@@ -1,0 +1,6 @@
+2026-01-20 11:14:12,106 INFO apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-20 11:14:12,107 INFO apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-20 11:14:12,107 INFO __main__ - Scheduler started
+2026-01-20 11:14:12,109 INFO apscheduler.scheduler - Added job "generate_daily_revenue_report" to job store "default"
+2026-01-20 11:14:12,109 INFO apscheduler.scheduler - Added job "log_unpaid_users_snapshot" to job store "default"
+2026-01-20 11:14:12,109 INFO apscheduler.scheduler - Scheduler started
